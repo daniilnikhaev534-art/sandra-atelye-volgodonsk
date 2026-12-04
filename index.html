@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сандра Ателье — Пошив и ремонт одежды в Волгодонске</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Mono:wght@400;500&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container bar-row">
+      <a href="#top" class="brand">
+        <span class="brand-name">Сандра Ателье</span>
+        <span class="brand-sub">Волгодонск · ул. Энтузиастов, 10Б</span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#services">Услуги</a>
+        <a href="#fitting">Запись на примерку</a>
+        <a href="#reviews">Отзывы</a>
+      </nav>
+      <a href="tel:+79198706898" class="tel">+7 (919) 870-68-98</a>
+    </div>
+  </header>
+
+  <div class="ruler-strip" aria-hidden="true">
+    <div class="container ruler-marks">
+      <span>0 см</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span><span>35</span><span>40</span><span>45</span><span>50 см</span>
+    </div>
+  </div>
+
+  <main id="top" class="seam-canvas">
+    <div class="container seam-frame">
+      <section class="hero seam-section" data-seam="01 / АТЕЛЬЕ">
+        <div class="hero-grid">
+          <div>
+            <div class="mono">ПОШИВ И РЕМОНТ ОДЕЖДЫ · ВОЛГОДОНСК</div>
+            <h1>Посадка по фигуре, бережный ремонт и индивидуальный пошив</h1>
+            <p class="lead">
+              Работаем с повседневной, деловой и нарядной одеждой на ул. Энтузиастов, 10Б. Аккуратная строчка, точная подгонка и внимательный подход к каждой ткани.
+            </p>
+            <div class="btns">
+              <a href="#services" class="btn-thread">Подобрать услугу</a>
+              <a href="tel:+79198706898" class="btn-linen">Позвонить мастеру</a>
+            </div>
+          </div>
+
+          <aside class="pattern-card">
+            <div class="mono">ПАСПОРТ МАСТЕРСКОЙ</div>
+            <dl class="spec-dl">
+              <div><dt>Адрес</dt><dd>г. Волгодонск, ул. Энтузиастов, д. 10Б</dd></div>
+              <div><dt>Телефон</dt><dd><a href="tel:+79198706898">+7 (919) 870-68-98</a></dd></div>
+              <div><dt>Рейтинг</dt><dd>5.0 из 5 на Яндекс Картах (46 отзывов)</dd></div>
+              <div><dt>Формат</dt><dd>Ремонт, подгонка и пошив на заказ</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <div class="horizontal-seam" aria-hidden="true"></div>
+
+      <section id="services" class="seam-section" data-seam="02 / УСЛУГИ">
+        <div class="section-head">
+          <div>
+            <div class="mono">ВЫБОР РАБОТ</div>
+            <h2>Что мы делаем для вашего гардероба</h2>
+          </div>
+          <p class="muted">Выберите категорию, отметьте особенности вещи и перенесите в заявку на примерку.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Категории услуг">
+          <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="repair">Ремонт и подгонка</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-tab="tailor">Индивидуальный пошив</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-tab="home">Домашний текстиль</button>
+        </div>
+
+        <div class="service-layout">
+          <div class="service-list" id="service-list"></div>
+
+          <aside class="notes-card">
+            <div class="mono">ДЕТАЛИ ИЗДЕЛИЯ</div>
+            <h3>Уточнения к заказу</h3>
+            <div class="chk-list">
+              <label><input type="checkbox" class="extra-chk" value="Нужна посадка по фигуре"> Нужна посадка по фигуре</label>
+              <label><input type="checkbox" class="extra-chk" value="Деликатная ткань (шёлк, трикотаж)"> Деликатная ткань (шёлк, трикотаж)</label>
+              <label><input type="checkbox" class="extra-chk" value="Срочный заказ"> Срочный заказ</label>
+            </div>
+            <p class="small-note">Выбранная услуга и отметки сразу добавятся в бланк записи ниже.</p>
+          </aside>
+        </div>
+      </section>
+
+      <div class="horizontal-seam" aria-hidden="true"></div>
+
+      <section id="reviews" class="seam-section" data-seam="03 / ДОВЕРИЕ">
+        <div class="trust-grid">
+          <div>
+            <div class="mono">ОЦЕНКА КЛИЕНТОВ</div>
+            <h2>Рейтинг 5.0 на Яндекс Картах</h2>
+            <p class="lead-sm">
+              Гости ателье отмечают ровные швы, аккуратную подгонку по фигуре, бережное отношение к сложным тканям и соблюдение сроков.
+            </p>
+            <a href="https://yandex.ru/maps/org/sandra_atelye/105053156507/" target="_blank" rel="noopener noreferrer" class="btn-linen">
+              Открыть отзывы на Яндекс Картах
+            </a>
+          </div>
+          <div class="steps-stitched">
+            <div class="st-row"><span>01</span><div><strong>Осмотр и примерка</strong><p>Смотрим посадку изделия, подбираем нитки и фурнитуру в тон.</p></div></div>
+            <div class="st-row"><span>02</span><div><strong>Точная работа</strong><p>Выполняем раскрой, подгонку или ремонт с контролем симметрии.</p></div></div>
+            <div class="st-row"><span>03</span><div><strong>Финальная примерка</strong><p>Проверяем посадку готовой вещи и выдаём отпаренное изделие.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="horizontal-seam" aria-hidden="true"></div>
+
+      <section id="fitting" class="seam-section" data-seam="04 / ЗАПИСЬ">
+        <div class="fit-grid">
+          <div>
+            <div class="mono">АДРЕС И КАРТА</div>
+            <h2>Ждём вас на ул. Энтузиастов, 10Б</h2>
+            <dl class="spec-dl">
+              <div><dt>Адрес</dt><dd>г. Волгодонск, ул. Энтузиастов, д. 10Б</dd></div>
+              <div><dt>Телефон</dt><dd><a href="tel:+79198706898">+7 (919) 870-68-98</a></dd></div>
+            </dl>
+            <div class="map-box">
+              <div class="map-skel" id="s-map-skel">Загрузка карты ул. Энтузиастов, 10Б...</div>
+              <iframe
+                title="Карта Сандра Ателье Волгодонск"
+                src="https://yandex.ru/map-widget/v1/?text=%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%AD%D0%BD%D1%82%D1%83%D0%B7%D0%B8%D0%B0%D1%81%D1%82%D0%BE%D0%B2%2C%2010%D0%91&z=16"
+                loading="lazy"
+                onload="document.getElementById('s-map-skel').style.display='none';">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <div class="mono">БЛАНК ЗАПИСИ</div>
+            <h3>Записаться на примерку</h3>
+            <form id="fit-form" novalidate>
+              <label class="lbl" for="f-name">Ваше имя</label>
+              <input id="f-name" class="inp" type="text" placeholder="Например, Анна" required>
+
+              <label class="lbl" for="f-phone">Телефон для связи</label>
+              <input id="f-phone" class="inp" type="tel" placeholder="+7 (919) 000-00-00" required>
+
+              <label class="lbl" for="f-task">Изделие и задача</label>
+              <textarea id="f-task" class="inp" rows="3" placeholder="Выберите услугу выше или опишите, что нужно сшить/подшить" required></textarea>
+
+              <div class="agree">
+                <input type="checkbox" id="f-agree" checked required>
+                <label for="f-agree">Согласен с <button type="button" class="link-btn" data-modal="privacy-modal">политикой обработки данных</button> и <button type="button" class="link-btn" data-modal="offer-modal">условиями приёма заказов</button>.</label>
+              </div>
+              <button type="submit" class="btn-thread full">Подготовить заявку</button>
+            </form>
+
+            <div id="f-res" class="res" hidden>
+              <pre id="f-pre"></pre>
+              <div class="btns">
+                <a href="tel:+79198706898" class="btn-thread">Позвонить мастеру</a>
+                <button type="button" id="f-copy" class="btn-linen">Скопировать текст</button>
+              </div>
+              <p id="f-status" class="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-row">
+      <div>
+        <strong>Сандра Ателье</strong>
+        <p>г. Волгодонск, ул. Энтузиастов, д. 10Б · Тел. +7 (919) 870-68-98</p>
+      </div>
+      <div class="foot-links">
+        <button type="button" class="link-btn" data-modal="privacy-modal">Политика данных</button>
+        <button type="button" class="link-btn" data-modal="offer-modal">Условия и оферта</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="privacy-modal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-card">
+      <div class="modal-head"><h3>Политика обработки персональных данных</h3><button type="button" class="modal-x" data-close>&times;</button></div>
+      <p>Оператор: «Сандра Ателье» (г. Волгодонск, ул. Энтузиастов, д. 10Б, тел. +7 (919) 870-68-98).</p>
+      <p>Данные (имя, телефон, описание изделия) используются только для согласования примерки и выполнения заказа.</p>
+    </div>
+  </div>
+
+  <div id="offer-modal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-card">
+      <div class="modal-head"><h3>Условия приёма изделий и публичная оферта</h3><button type="button" class="modal-x" data-close>&times;</button></div>
+      <p>Точная стоимость и срок выполнения работ определяются мастером после осмотра ткани и примерки изделия.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
