@@ -13,8 +13,11 @@
   <header class="topbar">
     <div class="container bar-row">
       <a href="#top" class="brand">
-        <span class="brand-name">Сандра Ателье</span>
-        <span class="brand-sub">Волгодонск · ул. Энтузиастов, 10Б</span>
+        <img src="assets/logo.jpg" alt="Логотип Сандра Ателье" class="brand-logo" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">Сандра Ателье</span>
+          <span class="brand-sub">Волгодонск · ул. Энтузиастов, 10Б</span>
+        </span>
       </a>
       <nav class="nav" aria-label="Навигация">
         <a href="#services">Услуги</a>
@@ -47,14 +50,21 @@
             </div>
           </div>
 
-          <aside class="pattern-card">
-            <div class="mono">ПАСПОРТ МАСТЕРСКОЙ</div>
-            <dl class="spec-dl">
-              <div><dt>Адрес</dt><dd>г. Волгодонск, ул. Энтузиастов, д. 10Б</dd></div>
-              <div><dt>Телефон</dt><dd><a href="tel:+79198706898">+7 (919) 870-68-98</a></dd></div>
-              <div><dt>Рейтинг</dt><dd>5.0 из 5 на Яндекс Картах (46 отзывов)</dd></div>
-              <div><dt>Формат</dt><dd>Ремонт, подгонка и пошив на заказ</dd></div>
-            </dl>
+          <aside class="hero-aside">
+            <figure class="stitched-photo hero-photo">
+              <img src="assets/workshop.jpg" alt="Мастер «Сандра Ателье» за швейной машиной" loading="eager">
+              <figcaption>Рабочий процесс в мастерской на ул. Энтузиастов, 10Б</figcaption>
+            </figure>
+
+            <div class="pattern-card">
+              <div class="mono">ПАСПОРТ МАСТЕРСКОЙ</div>
+              <dl class="spec-dl">
+                <div><dt>Адрес</dt><dd>г. Волгодонск, ул. Энтузиастов, д. 10Б</dd></div>
+                <div><dt>Телефон</dt><dd><a href="tel:+79198706898">+7 (919) 870-68-98</a></dd></div>
+                <div><dt>Рейтинг</dt><dd>5.0 из 5 на Яндекс Картах (46 отзывов)</dd></div>
+                <div><dt>Формат</dt><dd>Ремонт, подгонка и пошив на заказ</dd></div>
+              </dl>
+            </div>
           </aside>
         </div>
       </section>
@@ -94,17 +104,43 @@
 
       <div class="horizontal-seam" aria-hidden="true"></div>
 
-      <section id="reviews" class="seam-section" data-seam="03 / ДОВЕРИЕ">
+      <section id="reviews" class="seam-section" data-seam="03 / ФОТО И ОТЗЫВЫ">
+        <div class="section-head">
+          <div>
+            <div class="mono">ФОТО МАСТЕРСКОЙ И ОТЗЫВОВ</div>
+            <h2>Примеры работ, примерочная и рейтинг 5.0</h2>
+          </div>
+          <a href="https://yandex.ru/maps/org/sandra_atelye/105053156507/" target="_blank" rel="noopener noreferrer" class="btn-linen">
+            Все 46 отзывов на Яндекс Картах
+          </a>
+        </div>
+
+        <div class="photo-grid">
+          <figure class="stitched-photo">
+            <img src="assets/review-silk.jpg" alt="Шёлковое свадебное платье из отзыва клиентки на Яндекс Картах" loading="lazy">
+            <figcaption>Фото из отзыва на Яндекс Картах · Шёлковое свадебное платье</figcaption>
+          </figure>
+          <figure class="stitched-photo">
+            <img src="assets/fitting-room.jpg" alt="Светлая примерочная и стеллаж с нитками в «Сандра Ателье»" loading="lazy">
+            <figcaption>Примерочная и подбор ниток в тон · ул. Энтузиастов, 10Б</figcaption>
+          </figure>
+          <figure class="stitched-photo">
+            <img src="assets/dress-white.jpg" alt="Свадебное атласное платье на манекене" loading="lazy">
+            <figcaption>Пошив и посадка нарядных и свадебных платьев</figcaption>
+          </figure>
+          <figure class="stitched-photo">
+            <img src="assets/dress-blue.jpg" alt="Платье с фигурной отделкой низа на манекене" loading="lazy">
+            <figcaption>Аккуратная обработка низа и подгонка по фигуре</figcaption>
+          </figure>
+        </div>
+
         <div class="trust-grid">
           <div>
             <div class="mono">ОЦЕНКА КЛИЕНТОВ</div>
-            <h2>Рейтинг 5.0 на Яндекс Картах</h2>
+            <h3>Как проходит работа с изделием</h3>
             <p class="lead-sm">
               Гости ателье отмечают ровные швы, аккуратную подгонку по фигуре, бережное отношение к сложным тканям и соблюдение сроков.
             </p>
-            <a href="https://yandex.ru/maps/org/sandra_atelye/105053156507/" target="_blank" rel="noopener noreferrer" class="btn-linen">
-              Открыть отзывы на Яндекс Картах
-            </a>
           </div>
           <div class="steps-stitched">
             <div class="st-row"><span>01</span><div><strong>Осмотр и примерка</strong><p>Смотрим посадку изделия, подбираем нитки и фурнитуру в тон.</p></div></div>
